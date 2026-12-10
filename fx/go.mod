@@ -6,7 +6,7 @@ require (
 	github.com/kordar/gocfg-load-module/fx/v2 v2.0.0
 	github.com/kordar/goframework-goredis v0.1.1
 	github.com/kordar/goframework-gorm-mysql v1.1.1
-	github.com/kordar/gorbac v1.2.1
+	github.com/kordar/gorbac v1.2.2
 	github.com/kordar/gorbac-cache-redis v0.2.1
 	github.com/kordar/gorbac-gorm v0.1.1
 	github.com/kordar/gorbac-redis v0.1.1
