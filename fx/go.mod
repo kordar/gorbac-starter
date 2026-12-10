@@ -7,9 +7,9 @@ require (
 	github.com/kordar/goframework-goredis v0.1.1
 	github.com/kordar/goframework-gorm-mysql v1.1.1
 	github.com/kordar/gorbac v1.2.2
-	github.com/kordar/gorbac-cache-redis v0.2.1
-	github.com/kordar/gorbac-gorm v0.1.1
-	github.com/kordar/gorbac-redis v0.1.1
+	github.com/kordar/gorbac-cache-redis v0.2.2
+	github.com/kordar/gorbac-gorm v0.1.2
+	github.com/kordar/gorbac-redis v0.1.2
 	github.com/spf13/cast v1.6.0
 	go.uber.org/fx v1.24.0
 )
